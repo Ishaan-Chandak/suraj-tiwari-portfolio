@@ -10,7 +10,7 @@ html{scroll-padding-top:var(--nav-h)}
 .paper-motion .paper-document{margin-top:calc(var(--nav-h) - 100svh)}
 .paper-motion .paper-document:not(.is-open){background:transparent;pointer-events:none}
 .paper-motion .paper-document:not(.is-open) .document-rest{visibility:hidden}
-.document-page{position:relative;background:var(--doc-paper);transform-origin:0 0;min-width:0}
+.document-page{position:relative;background:var(--doc-paper);transform-origin:0 0;min-width:0;min-height:calc(100svh - var(--nav-h))}
 .paper-motion .paper-document:not(.is-open) .document-page{clip-path:inset(0 0 max(0px,calc(100% - var(--page-view-h, 100svh))) 0);will-change:transform;pointer-events:none}
 .document-page.section{border:0;padding-block:clamp(28px,4.5vh,64px) clamp(55px,8vw,100px)}
 .document-page .section-head{margin-bottom:clamp(18px,3vh,35px)}
